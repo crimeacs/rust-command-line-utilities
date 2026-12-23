@@ -107,6 +107,10 @@ A multi-threaded file-tree visualizer and disk usage analyzer. (I usually use it
 A modern, maintained replacement for ls
 <br>![GitHub Repo stars](https://img.shields.io/github/stars/eza-community/eza?style=flat) ![GitHub last release](https://img.shields.io/github/release-date/eza-community/eza?style=flat)
 
+**[fastscan](https://github.com/crimeacs/fastscan)**
+Sub-second near-duplicate code clone detector (`jscpd` drop-in), million-doc JSONL fuzzy deduplicator, and binary similarity search engine
+<br>![GitHub Repo stars](https://img.shields.io/github/stars/crimeacs/fastscan?style=flat) ![GitHub last release](https://img.shields.io/github/release-date/crimeacs/fastscan?style=flat)
+
 **[fclones](https://github.com/pkolaczk/fclones)**
 An "efficient duplicate file finder"
 <br>![GitHub Repo stars](https://img.shields.io/github/stars/pkolaczk/fclones?style=flat) ![GitHub last release](https://img.shields.io/github/release-date/pkolaczk/fclones?style=flat)
